@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth</title>
+<!-- tailwind css -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+<!-- daisyui link -->
+ <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+
+ <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+
+<header>
+<div class="navbar bg-[#15803D] h-[91px] w-full">
+  <div class="navbar-start md:ml-[50px]">
+    <h1 class="font-semibold text-[18px] text-white">Green Earth</h1>
+  </div>
+  <div class="navbar-center hidden lg:flex md:gap-10 sm: gap-[10px]  text-white text-[18px]">
+    <a href="">About</a>
+    <a href="">Gallery</a>
+    <a href="">Plant a Tree</a>
+
+  </div>
+  <div class="navbar-end ">
+    <a class=" bg-[#FACC15] rounded-2xl  w-[131px] h-[43px] text-center  text-[#15803D] p-2 cursor-pointer md:mr-[50px]">Plant a Tree</a>
+  </div>
+</div>
+</header>
+
+
+
+
+<!-- body section starts -->
+
+
+<body>
+<div class="flex justify-between w-fulll h-[383px] bg-[#CFF0DC]">
+
+<div class=""><img class="h-full w-full" src="./assets/hero-leaf1.png" alt=""></div>
+<div class=" text-center  my-auto"> 
+    <h2 class="font-bold text-[35px] mb-5  ">Plant a Tree, Grow a Future</h2>
+    <p>Join our mission to plant 1 million trees and make the Earth greener for future generations.</p>
+    <button class="bg-[#FACC15] p-3 rounded-2xl mt-6 cursor-pointer ">Get Involved</button>
+</div>
+<div class=""><img class="w-full h-full" src="./assets/hero-leaf2.png" alt=""></div>
+</div>
+
+<!-- choose trees -->
+ <section>
+  <h2 class="text-center font-bold text-[25px] mt-[15px]">Choose Your Trees</h2>
+ <div class="w-11/12  mx-auto md:flex gap-[4px] justify-between mt-6  bg-[#CFF0DC]">
+  
+    <div class=" md:w-2/12 sm:w-11/12 bg-white gap-10">
+      <h1  class="sm:text-center font-semibold text-[20px] mb-[10px]">Categories</h1>  
+  <div class="flex flex-wrap  md:flex-col" id="categories-container"></div>
+  </div>
+
+
+  <div class="sm:w-full md:w-9/12 bg-[#EDEDED]">
+    <div class="grid grid-cols-3 gap-2" id="plants-items"> </div>
+</div>
+  
+  <div class="md:w-2/12 bg-white"><h2>Your Cart</h2></div>
+ </div>
+</section>
+
+   
+<!-- About the Campaign section -->
+<section class="md: w-8/12  md:h-[610px] mx-auto mt-[30px]">
+   <h2 class=" font-bold text-[30px] text-center">About the Campaign</h2>
+ 
+   <div class="md:flex md:justify-between gap-5 mt-10">
+ 
+    <img src="./assets/about.png" alt="">
+
+    <div class="sm: mt-[15px]  md:my-auto ">
+      <p>Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
+       <ul class="list-disc ml-5 ">
+        <li> Restoration of natural habitats</li>
+        <li>Improvement of air quality</li>
+        <li>Support for local communities</li>
+</ul>
+ </div>
+ </div>
+</section>
+
+
+
+<!-- Our Impact section -->
+ <section>
+  <div class="w-full h-[237px] mt-[60px] bg-[#CFF0DC]">
+  <h2 class="text-center font-semibold text-[28px] mt-10">Our Impact</h2>
+  <div class="flex w-10/12 mx-auto justify-between">
+    <div class="w-3/12 h-[120px] bg-white rounded-xl text-center p-5 mt-10">
+      <h2 class="text-[#15803D] font-bold text-[30px]">500+</h2>
+      <p>Trees Planted</p>
+    </div>
+    <div class="w-3/12 h-[120px] bg-white rounded-xl text-center p-5 mt-10">
+      <h2 class="text-[#15803D] font-bold text-[30px]">120+</h2>
+      <p>Communities Involved</p>
+    </div>
+
+    <div class="w-3/12 h-[120px] bg-white rounded-xl text-center p-5 mt-10">
+      <h2 class="text-[#15803D] font-bold text-[30px]">30+</h2>
+      <p>Countries Reached</p>
+    </div>
+  </div>
+</div>
+ </section>
+
+
+ <!-- Plant a Tree Today section -->
+
+<section>
+  <div class="w-full h-[591px] bg-[#166534] border-1 border-[#166534]">
+    <h2 class="text-white text-center font-bold text-[28px] mt-[60px] mb-[40px]">Plant a Tree Today</h2>
+   
+   
+    <div class="md:w-[650px]  md:h-[311px] mx-auto  bg-[#15803D] rounded-xl p-5">
+      <form   action="">
+    <input type="text"placeholder="Your Name" class="w-full h-[43px] rounded-xl mt-[30px] mx-auto p-3 bg-white">
+    <input type="email" placeholder="Your Email" class="w-full h-[43px] rounded-xl mt-[20px] mx-auto p-3 bg-white">
+    <input type="text" placeholder="Number Of Trees" class="w-full h-[43px] rounded-xl mt-[20px] mx-auto p-3 bg-white">
+    <button class="w-full h-[43px] bg-[#FACC15] rounded-2xl text-[#15803D] font-semibold mt-[20px] cursor-pointer">Donate Now</button>
+   </form></div>
+</div>
+</section>
+
+<!-- footer section -->
+  
+<footer>
+  <div class="w-full h-[72px] bg-[#15803D] border-1 border-[#15803D]">
+    <h2 class="text-white font-semibold text-[24px] text-center mt-[20px]" >© 2025 Green Earth. All Donate NowRights Reserved.</h2></div>
+</footer>
+
+
+
+<script src="./index.js"></script>
+</body>
+</html>
